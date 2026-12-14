@@ -1,0 +1,28 @@
+AUDIO PERSONALIZADO (opcional)
+==============================
+
+Todo el sonido del Capítulo 1 se sintetiza por código, así que el juego funciona sin archivos de audio
+y nunca hay referencias rotas.
+
+Si quieres sustituir un sonido por una grabación propia (o con licencia de uso), coloca un AudioClip
+en ESTA carpeta con exactamente uno de estos nombres (sin extensión: .wav, .ogg o .mp3):
+
+  Ambiente:   rain, wind, hum
+  Música:     drone, music_menu, music_tension, music_chase
+  Jugador:    step0, step1, step2, step3, step_out0, step_out1, breath, heartbeat, flash_click
+  Puertas:    door_open, door_close, door_slam, door_locked, drawer, unlock, chains
+  Sustos:     whisper0, whisper1, whisper2, name_call, bang, knock, clatter, squeak, radio, tv_static, thunder
+  Teléfono:   phone_ring, phone_voice
+  Grabación:  tape            (dura 21,5 s; los subtítulos están sincronizados en StoryText.Tape)
+  Entidad:    growl, scream, stinger, step_obs
+  Interfaz:   ui_click, ui_hover, beep, error, success, pickup, paper
+
+Ejemplo: Assets/ElUltimoTurno/Resources/ElUltimoTurno/Audio/tape.wav
+El juego lo usará automáticamente la próxima vez que pulses Play.
+
+CAPÍTULO 2 – LOS PACIENTES (mismos pasos: un .wav/.ogg con este nombre sustituye al sonido sintetizado)
+  Ambiente:   drone_ch2, vent, drip, monitor_hum, patients, music_tension2, music_chase2, music_box
+  Enfermera:  nurse_step, nurse_breath, nurse_hum, nurse_scream, nurse_voice0, nurse_voice1, nurse_voice2
+  Paciente 017 / sustos: whisper_017, child_cry, glass_knock, bed_screech, door_bang, stinger2
+  Energía y puertas: breaker, spark, power_fail, power_on, alarm, metal_door, metal_slam, key_click, card_ok, card_bad
+  Voces y grabaciones: pa_voice, pa_power, final_voice, tape_intro, tape_nurse, tape_017a, tape_017b

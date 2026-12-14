@@ -1,0 +1,39 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Memory captures
+MemoryCaptures/
+
+# Addressables and generated data
+Assets/AddressableAssetsData/*/*.bin*
+
+# Visual Studio / Rider / VS Code
+.vscode/
+.idea/
+*.sln.iml
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity project files (optional: keep solution/csproj out)
+# Uncomment if you do not want these generated files in git
+# *.csproj
+# *.unityproj
+# *.sln
+# *.slnx
+
+# OS files
+.DS_Store
+Thumbs.db
